@@ -24,6 +24,11 @@ Só siga em frente se o resultado for aprovado. Rode de novo a cada troca de mod
 
 As regras de agenda têm testes próprios, sem custo: `npm test`.
 
+## Avisos ao barbeiro
+
+Com `telefoneAviso` preenchido em `config/cliente.ts`, esse WhatsApp recebe uma mensagem quando a IA marca, remarca ou cancela, quando um cliente avisa que vai atrasar e quando alguém precisa de atendimento humano.
+Use um número diferente do conectado.
+
 ## Atraso
 
 Na agenda de hoje, toque em Atraso, escolha o barbeiro e os minutos. O painel mostra quem é afetado, e só envia depois que você confirmar.
@@ -37,6 +42,6 @@ Sem `TRANSCRIPTION_API_KEY`, a IA pede para o cliente escrever. Com uma chave da
 
 ## Cliente novo
 
-1. Copie a pasta sem `.env`, `node_modules`, `.next` e `.git`.
-2. Edite `config/cliente.ts`: nome, endereço, horários, barbeiros, serviços e preços. Em `telefoneAviso`, o WhatsApp que recebe os avisos de horário, diferente do número conectado.
+1. Baixe o código com `git clone https://github.com/YohanParrela/atendente-whatsapp.git nome-do-cliente` e apague a pasta `.git` de dentro. Assim os dados do cliente nunca vão para o GitHub.
+2. Edite `config/cliente.ts`: nome, endereço, horários, barbeiros, serviços e preços. Preencha também o `telefoneAviso`.
 3. Siga "Ligar" em um servidor próprio daquele cliente.
