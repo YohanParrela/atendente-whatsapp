@@ -1,0 +1,32 @@
+{
+  "name": "atendente",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "worker": "tsx --env-file-if-exists=.env src/worker.ts",
+    "db:setup": "tsx --env-file-if-exists=.env scripts/db-setup.ts",
+    "test": "vitest run",
+    "test:ia": "tsx --env-file-if-exists=.env scripts/testar-ia.ts",
+    "typecheck": "tsc --noEmit",
+    "setup": "tsx scripts/criar-env.ts"
+  },
+  "dependencies": {
+    "next": "^16.5.1",
+    "openai": "^7.74.1",
+    "postgres": "^4.3.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tsx": "^4.23.16",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
